@@ -135,6 +135,6 @@ unfortunately, **there is no recovery option**. the backup system has no account
 
 ## general tips
 
-- when in doubt, **try chrome or firefox** - they have the most consistent behavior with the game
+- when in doubt, **try chrome or firefox** - they have the most consistent behavior with the game and the game is tested on these browsers!
 - the **nightly build** (nightly.authsrng.xyz) may have bugs by design - don't use it for your main save
 - if something seems broken but worked before, a browser update or extension may be interfering - try disabling extensions or using a private/incognito window
