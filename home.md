@@ -1,4 +1,4 @@
-welcome to the auth's RNG wiki! how the game works, the RNG system, and technical info can be found here.
+welcome to the auth's RNG community wiki! how the game works, the RNG system, and technical info can be found here. (almost) everything is documented here!
 
 we are currently actively moving the FAQ to here for easier access and a more better reading experience. hang tight!
 
