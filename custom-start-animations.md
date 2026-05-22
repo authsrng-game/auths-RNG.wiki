@@ -1,3 +1,5 @@
+# auth's rng - custom start animations
+
 when you click "custom (javascript)" in the theme editor for start animations, it requires you to use javascript to make your own for full control. however, some users may not be familiar with programming.
 
 <p>the custom start animation system lets you write arbitrary javascript that runs as the game's loading screen. your code runs inside a sandboxed function call and receives everything it needs to build, animate, and dismiss the overlay.</p>
