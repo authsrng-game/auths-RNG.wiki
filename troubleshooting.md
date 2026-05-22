@@ -116,9 +116,9 @@ the page will reload and your save should be restored.
 ### still not working?
 
 report it in:
-- **discord:** #bugs channel at [[discord.gg/mtdw8jjyqx](https://discord.gg/mtdw8jjyqx)](https://discord.gg/mtdw8jjyqx)
-- **nerimity:** [[nerimity.com/i/k0zup](https://nerimity.com/i/k0zup)](https://nerimity.com/i/k0zup)
-- **github issues:** [[github.com/auth1ery/auths-rng](https://github.com/auth1ery/auths-rng)](https://github.com/auth1ery/auths-rng)
+- **discord:** #bugs channel at [discord.gg/mTDw8jJYqX](https://discord.gg/mTDw8jJYqX)
+- **nerimity:** [nerimity.com/i/K0zUp](https://nerimity.com/i/K0zUp)
+- **github issues:** [github.com/auth1ery/auths-RNG](https://github.com/auth1ery/auths-RNG)
 - **email:** hello@authsrng.xyz
 
 ---
